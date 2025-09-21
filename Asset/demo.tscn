@@ -1,10 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://najkkig008ml"]
+[gd_scene load_steps=5 format=3 uid="uid://najkkig008ml"]
 
 [ext_resource type="Script" uid="uid://da86kvrf0m5kl" path="res://Asset/demo.gd" id="1_buncw"]
 [ext_resource type="PackedScene" uid="uid://b2ytcx4jasl5e" path="res://Asset/Walking.tscn" id="1_h3pje"]
 [ext_resource type="PackedScene" uid="uid://cpxwknqesf72f" path="res://Asset/Base.glb" id="3_tdyfk"]
-[ext_resource type="PackedScene" uid="uid://myraie1g701x" path="res://Asset/Generator.glb" id="4_343rq"]
-[ext_resource type="PackedScene" uid="uid://dh37l425a302n" path="res://Asset/Wireless Machine.glb" id="5_y4n7y"]
 
 [sub_resource type="Environment" id="Environment_tdyfk"]
 background_mode = 1
@@ -22,25 +20,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.91394, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.1252, 0, 0)
 
 [node name="Walking4" parent="." instance=ExtResource("1_h3pje")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.6586, -0.0393219, 0.00757217)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.6586, 0.427043, 0.00757217)
 
 [node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.53933, 3, 11.6431)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.53933, 5.04201, 15.7836)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.07548, 18.1125, 14.5066)
 
-[node name="Root Scene2" parent="." instance=ExtResource("4_343rq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.54949, 0.5019, -1.64639)
-
-[node name="Root Scene3" parent="." instance=ExtResource("5_y4n7y")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.9807, 0.47484, 5.85732)
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_tdyfk")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
-
 [node name="Root Scene" parent="." instance=ExtResource("3_tdyfk")]
-transform = Transform3D(13.43, 0, 0, 0, -0.42, 0, 0, 0, 17.7744, 7, 1, 4)
+transform = Transform3D(13.43, 0, 0, 0, -0.42, 0, 0, 0, 17.7744, 7, 0.644932, 4)
